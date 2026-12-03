@@ -5,7 +5,7 @@
 	 Created on:   	10/9/2017 11:59 AM
 	 Modified :     11/15/2017 09:28 AM
      Created by:   	Mark Gladson
-	 Organization: 	DXC
+	 Organization: 	DXC - xxx
 	 Filename:     	deployvms.ps1
 	===========================================================================
 	.DESCRIPTION
